@@ -1,2 +1,5 @@
 print("hello honey")
-print ("la impresion de pueba")
+print ("Vamos juntos a trabajar hoy")
+# empecemos declarando variables
+
+edad = input("¿Que edad tienes?")
